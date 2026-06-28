@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com João Otávio Almeida.">
+  <title>Contato | João Otávio Almeida</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Navegação principal">
+    <a class="brand" href="index.html" aria-label="Página inicial do portfólio">
+      João<span>.</span>
+    </a>
+
+    <ul class="nav-links" data-nav-links>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html" aria-current="page">Contato</a></li>
+    </ul>
+
+    <div class="header-actions">
+      <button class="icon-button" type="button" data-theme-toggle aria-label="Ativar tema claro">☾</button>
+      <button class="menu-button" type="button" data-menu-button aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main id="conteudo">
+  <section class="page-hero">
+    <div class="container reveal">
+      <p class="eyebrow">Contato</p>
+      <h1 class="gradient-text">Vamos conversar sobre tecnologia e projetos.</h1>
+      <p>Use os links profissionais ou teste o formulário demonstrativo abaixo.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-layout">
+      <aside class="card reveal" aria-labelledby="dados-contato">
+        <h2 id="dados-contato">Canais de contato</h2>
+        <p class="contact-copy">
+          Os endereços de LinkedIn e GitHub estão como exemplo e devem ser substituídos pelos seus perfis reais.
+        </p>
+        <div class="contact-list">
+          <a href="mailto:joaooalmeida88@gmail.com">✉ joaooalmeida88@gmail.com</a>
+          <a href="https://www.linkedin.com/in/joão-otávio-almeida-1596b9339" target="_blank" rel="noopener noreferrer">↗ LinkedIn</a>
+          <a href="https://w.app/8pj2xw" target="_blank" rel="noopener noreferrer">↗ WhatsApp</a>
+        </div>
+      </aside>
+
+      <section class="card reveal" aria-labelledby="formulario-contato">
+        <h2 id="formulario-contato">Envie uma mensagem</h2>
+        <form class="form" data-contact-form novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <input id="assunto" name="assunto" type="text">
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+          </div>
+
+          <button class="button" type="submit">Validar mensagem</button>
+          <p class="form-feedback" data-form-feedback aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© <span data-current-year></span> João Otávio Almeida.</p>
+    <p>Desenvolvido com HTML, CSS e JavaScript.</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+
+</body>
+</html>
